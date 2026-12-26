@@ -1,0 +1,19 @@
+{
+  "name": "效果图工作台",
+  "short_name": "无糖却甜",
+  "description": "室内设计效果图接单与出图记录工作台",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f2ea",
+  "theme_color": "#3f5540",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
